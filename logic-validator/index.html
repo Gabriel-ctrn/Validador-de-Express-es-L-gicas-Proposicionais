@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Validador de Expressões Lógicas</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Validador de Lógica Proposicional</h1>
+
+    <input
+      id="expression"
+      placeholder="Ex: (p ∧ q) → ¬r"
+      autocomplete="off"
+    />
+
+    <button id="run">Validar</button>
+
+    <p id="classification"></p>
+
+    <table id="truth-table"></table>
+
+    <p id="error" class="error"></p>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+
+</body>
+</html>
+
